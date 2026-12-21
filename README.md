@@ -7,6 +7,7 @@ Repositório com os desafios que resolvi durante minha trilha de aprendizagem em
 | Desafio | Tema | Conceitos usados |
 |---|---|---|
 | [01 – Primeira letra maiúscula](Strings/Desafio1) | Strings | Split, foreach, List, Join |
+| [02 – Maiúsculas, minúsculas e contagem](Strings/Desafio2) | Strings | ToUpper, ToLower, Replace, Length |
 
 ## Como executar
 
