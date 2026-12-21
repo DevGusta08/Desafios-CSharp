@@ -12,6 +12,9 @@ class Program
             case "1":
                 Desafio1.Executar();
                 break;
+            case "2":
+                Desafio2.Executar();
+                break;
             default:
                 Console.WriteLine("Desafio não encontrado.");
                 break;
